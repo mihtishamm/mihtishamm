@@ -1,7 +1,7 @@
 <h1 align="center">Hi, I'm Muhammad Ihtisham Anwar 👋</h1>
 
 <p align="center">
-  <b>Full Stack Developer</b> · 6+ years building scalable web apps with <b>Laravel</b>, <b>Node.js</b> and <b>React</b><br/>
+  <b>Full Stack Developer</b> · 7+ years building scalable web apps with <b>Laravel</b>, <b>Node.js</b> and <b>React</b><br/>
   📍 Lahore, Pakistan · 🌍 Working remotely with teams in Europe
 </p>
 
