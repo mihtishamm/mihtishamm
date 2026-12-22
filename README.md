@@ -123,14 +123,14 @@ Corporate website and tooling for an event management and hostess/promoter agenc
 
 ---
 
-## 📊 GitHub Stats
+<!-- ## 📊 GitHub Stats
 
-<!-- <p align="center">
+<p align="center">
   <img height="170" src="https://github-readme-stats.vercel.app/api?username=YOUR-GITHUB-USERNAME&show_icons=true&theme=tokyonight&hide_border=true" alt="GitHub stats"/>
   <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR-GITHUB-USERNAME&layout=compact&theme=tokyonight&hide_border=true" alt="Top languages"/>
-</p> -->
+</p>
 
----
+--- -->
 
 ## 📫 Let's Connect
 
